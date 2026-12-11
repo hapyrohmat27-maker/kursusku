@@ -1,0 +1,8 @@
+# Kredensial lokal - JANGAN di-commit
+config/database.php
+.env
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
