@@ -40,3 +40,16 @@ git checkout -b feature-jadwal    # jadwal/*, pelatihan/*, includes/jadwal.php
 git checkout -b feature-absensi   # absensi/*, includes/absensi.php
 ```
 Setiap fitur berada di folder + file `includes/` sendiri sehingga merge antar-branch minim konflik.
+## Fitur Aplikasi
+
+- Dashboard ringkasan data
+- Manajemen peserta
+- Manajemen pelatihan
+- Penjadwalan dengan validasi jadwal bentrok
+- Absensi peserta
+
+## Teknologi
+
+- PHP Native
+- MySQL
+- XAMPP (Apache dan MySQL)
